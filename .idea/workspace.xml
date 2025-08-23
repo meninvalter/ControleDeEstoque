@@ -7,7 +7,6 @@
     <list default="true" id="20e6e231-1052-4b29-a251-76244ce48148" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/Application/Program.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Application/Program.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/entities/Product.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/entities/Product.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -88,11 +87,19 @@
       <option name="project" value="LOCAL" />
       <updated>1755882349475</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Controle de estoque v2">
+      <created>1755940140916</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1755940140917</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Controle de estoque v1" />
-    <option name="LAST_COMMIT_MESSAGE" value="Controle de estoque v1" />
+    <MESSAGE value="Controle de estoque v2" />
+    <option name="LAST_COMMIT_MESSAGE" value="Controle de estoque v2" />
   </component>
 </project>
